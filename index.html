@@ -7,43 +7,67 @@
 <style>
 
 body{
-font-family: Arial;
 margin:0;
+font-family: Arial, sans-serif;
 background:#fffaf3;
+color:#333;
 text-align:center;
 }
 
 header{
 background:#c0392b;
 color:white;
-padding:15px;
+padding:20px;
 }
 
-section{
+.hero{
+background:#e67e22;
+color:white;
+padding:60px 20px;
+}
+
+.hero h1{
+margin:0;
+font-size:28px;
+}
+
+.section{
 padding:40px 20px;
+}
+
+.products{
+display:grid;
+grid-template-columns:1fr;
+gap:15px;
 }
 
 .card{
 background:white;
-margin:15px;
 padding:20px;
-border-radius:10px;
-box-shadow:0 5px 15px rgba(0,0,0,0.1);
+border-radius:12px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
 }
 
 button{
-background:#e67e22;
+background:#c0392b;
 color:white;
 border:none;
-padding:10px 20px;
-border-radius:20px;
+padding:12px 20px;
+border-radius:25px;
+font-size:16px;
 }
 
 footer{
-background:#c0392b;
+background:#333;
 color:white;
 padding:15px;
 margin-top:30px;
+}
+
+@media(min-width:768px){
+.products{
+grid-template-columns:repeat(3,1fr);
+}
 }
 
 </style>
@@ -53,41 +77,49 @@ margin-top:30px;
 
 <header>
 <h2>State Delicious</h2>
-<p>Authentic Traditional Foods</p>
+<p>Authentic State-Level Delicacies</p>
 </header>
 
-<section>
-<h3>Our Products</h3>
-
-<div class="card">
-<h4>Traditional Pickles</h4>
-<p>Mango, Lemon & Mixed Pickles</p>
-</div>
-
-<div class="card">
-<h4>Sindhi Papad</h4>
-<p>Authentic Sun-Dried Papad</p>
-</div>
-
-<div class="card">
-<h4>Aromatic Soups</h4>
-<p>Healthy & Traditional Soup Blends</p>
-</div>
-
-<div class="card">
-<h4>Healthy Laddus</h4>
-<p>Made with Dry Fruits & Jaggery</p>
-</div>
-
-<div class="card">
-<h4>Authentic Farsan</h4>
-<p>Crunchy Traditional Snacks</p>
-</div>
-
+<section class="hero">
+<h1>Traditional Taste. Healthy Living.</h1>
+<p>Pickles • Sindhi Papad • Aromatic Soups • Healthy Laddus • Farsan</p>
 </section>
 
-<section>
-<h3>Order Now</h3>
+<section class="section">
+<h2>Our Premium Products</h2>
+
+<div class="products">
+
+<div class="card">
+<h3>Traditional Pickles</h3>
+<p>Authentic mango, lemon & mixed pickles.</p>
+</div>
+
+<div class="card">
+<h3>Sindhi Papad</h3>
+<p>Sun-dried crispy papad made from urad dal.</p>
+</div>
+
+<div class="card">
+<h3>Aromatic Soups</h3>
+<p>Healthy traditional soup blends.</p>
+</div>
+
+<div class="card">
+<h3>Healthy Laddus</h3>
+<p>Made with jaggery, dry fruits & seeds.</p>
+</div>
+
+<div class="card">
+<h3>Authentic Farsan</h3>
+<p>Crunchy traditional snacks full of flavor.</p>
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<h2>Order Now</h2>
 <p>Click below to order on WhatsApp</p>
 <a href="https://wa.me/918625007323">
 <button>Order on WhatsApp</button>
@@ -95,7 +127,7 @@ margin-top:30px;
 </section>
 
 <footer>
-© 2026 State Delicious
+© 2026 State Delicious | Crafted with Tradition
 </footer>
 
 </body>
